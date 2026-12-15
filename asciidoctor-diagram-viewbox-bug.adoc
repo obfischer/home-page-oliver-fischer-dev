@@ -1,0 +1,192 @@
+= Bug in asciidoctor-diagram: falsche Bildgröße bei negativem viewBox-Ursprung
+:toc:
+
+Stand: 2026-12-15, asciidoctor-diagram 3.1.0
+
+== Symptom
+
+Im Artikel `content/posts/2026/was-ist-plattform-engineering/index.adoc` erscheint
+über und unter dem Mermaid-Blockdiagramm ein großer leerer Abstand (je ca. 100px),
+insbesondere zwischen Diagramm und Bildunterschrift.
+
+Der Abstand liegt *innerhalb* des Bildes, nicht im Seitenlayout.
+asciidoctor-diagram erzeugt:
+
+[source,html]
+----
+<img src="diag-mermaid-md5-….svg" alt="Diagram" width="675" height="483"/>
+----
+
+Die SVG selbst hat jedoch:
+
+----
+viewBox='-5 -209 670.8125 274'
+----
+
+also tatsächlich ca. 671 × 274. Wegen `preserveAspectRatio='xMidYMid meet'`
+zentriert der Browser das Diagramm vertikal in der zu hohen Box.
+
+== Ursache
+
+Datei `lib/asciidoctor-diagram/util/svg.rb`, Methode `SVG.post_process_image`.
+Mermaid setzt nur `width='100%'` und keine `height`, daher wird die Größe aus der
+`viewBox` abgeleitet:
+
+[source,ruby]
+----
+viewbox = root.attributes['viewBox']
+if (v = VIEWBOX_REGEX.match(viewbox)) && width.nil? && height.nil?
+  min_x = to_numeric(v[:min_x])
+  min_y = to_numeric(v[:min_y])
+  width ||= to_numeric(v[:width]) - min_x
+  height ||= to_numeric(v[:height]) - min_y
+end
+----
+
+Die `viewBox` hat das Format `min-x min-y width height`. Die dritte und vierte
+Zahl sind bereits Breite und Höhe. Das Abziehen des Ursprungs ist falsch:
+
+* Breite: 670.8125 − (−5) = 675.8 → `width="675"`
+* Höhe: 274 − (−209) = 483 → `height="483"`
+
+Bei einem Ursprung von `0 0` fällt der Fehler nicht auf. Mermaid-Blockdiagramme
+werden aber um den Nullpunkt herum gezeichnet und haben einen negativen `min-y`.
+
+Es ist *kein* Mermaid-Bug: Ein negativer viewBox-Ursprung ist gültiges SVG, und die
+viewBox umschließt den Inhalt exakt.
+
+== Workaround im Blog
+
+In `assets/customization.css` (eingebunden über `customCSS` in `hugo.toml`):
+
+[source,css]
+----
+.imageblock img {
+  height: auto;
+}
+----
+
+Der Browser ignoriert dann das falsche `height`-Attribut und berechnet die Höhe
+aus Breite und Seitenverhältnis der SVG. Wirkt für alle Diagramme.
+
+== Korrekte Implementierung
+
+[source,ruby]
+----
+viewbox = root.attributes['viewBox']
+if (v = VIEWBOX_REGEX.match(viewbox)) && width.nil? && height.nil?
+  width = to_numeric(v[:width])
+  height = to_numeric(v[:height])
+end
+----
+
+Optional, aber nicht Teil des eigentlichen Fixes:
+
+* `||=` durch `=` ersetzen, da der Block nur bei `nil`-Werten läuft.
+* Die SVG-Spezifikation erlaubt auch Kommas als Trennzeichen in der `viewBox`.
+  Robustere Regex:
++
+[source,ruby]
+----
+VIEWBOX_REGEX = /^\s*(?<min_x>-?\d+(?:\.\d+)?)[\s,]+(?<min_y>-?\d+(?:\.\d+)?)[\s,]+(?<width>\d+(?:\.\d+)?)[\s,]+(?<height>\d+(?:\.\d+)?)\s*$/
+----
+
+Für den PR nur den eigentlichen Fix einreichen.
+
+== Testen eines eigenen PRs
+
+Hinweis: Das installierte Gem enthält keine Specs. Die Angaben zur Teststruktur
+(RSpec, `spec/`, Name des Test-Helpers) nach dem Klonen im Repo prüfen.
+
+=== 1. Repo klonen
+
+[source,bash]
+----
+git clone https://github.com/asciidoctor/asciidoctor-diagram.git
+cd asciidoctor-diagram
+bundle install
+----
+
+=== 2. Unit-Test schreiben
+
+`SVG.post_process_image` ist reines Ruby, es werden keine externen Tools benötigt.
+Zum Beispiel `spec/svg_spec.rb`:
+
+[source,ruby]
+----
+require_relative 'test_helper'
+require 'asciidoctor-diagram/util/svg'
+
+describe Asciidoctor::Diagram::SVG do
+  it 'uses viewBox width and height regardless of a negative origin' do
+    svg = '<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="-5 -209 670.8125 274"></svg>'
+
+    _, width, height = Asciidoctor::Diagram::SVG.post_process_image(svg, false)
+
+    expect(width).to eq(670.8125)
+    expect(height).to eq(274)
+  end
+
+  it 'uses viewBox width and height with a zero origin' do
+    svg = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 100"></svg>'
+
+    _, width, height = Asciidoctor::Diagram::SVG.post_process_image(svg, false)
+
+    expect(width).to eq(200)
+    expect(height).to eq(100)
+  end
+end
+----
+
+Zuerst *ohne* Fix ausführen: Der erste Test muss mit `675.8125` / `483` fehlschlagen.
+Dann Fix einbauen.
+
+[source,bash]
+----
+bundle exec rspec spec/svg_spec.rb
+----
+
+=== 3. Bestehende Testsuite
+
+[source,bash]
+----
+bundle exec rspec
+----
+
+Viele Specs benötigen die jeweiligen Diagramm-Tools (PlantUML, Graphviz, Mermaid …)
+und schlagen ohne diese fehl. Relevant sind vor allem Specs, die SVG-Größen prüfen.
+Den Rest prüft die CI des Projekts.
+
+=== 4. Mit dem Blog testen
+
+Hugo ruft das systemweite `asciidoctor` auf (`/opt/homebrew/...`), nicht über Bundler.
+Direkter Aufruf mit dem lokalen Checkout:
+
+[source,bash]
+----
+cd content/posts/2026/was-ist-plattform-engineering
+asciidoctor -I /pfad/zu/asciidoctor-diagram/lib -r asciidoctor-diagram \
+  -o /tmp/test.html index.adoc
+grep -o '<img src="diag-mermaid[^>]*>' /tmp/test.html
+----
+
+Erwartet: `width="670" height="274"`. Die dabei erzeugten Diagrammdateien neben
+`index.adoc` anschließend löschen.
+
+Für die komplette Seite in Hugo das Gem aus dem Checkout bauen und installieren:
+
+[source,bash]
+----
+gem build asciidoctor-diagram.gemspec
+gem install ./asciidoctor-diagram-*.gem
+hugo server
+# danach:
+gem uninstall asciidoctor-diagram -v <version>
+----
+
+== Offene Punkte
+
+* [ ] Workaround (CSS) im Blog eintragen
+* [ ] Prüfen, ob der Bug upstream bereits gemeldet/behoben ist
+* [ ] Issue bzw. PR bei https://github.com/asciidoctor/asciidoctor-diagram erstellen
+* [ ] Nach einem Release mit Fix das Gem aktualisieren und den CSS-Workaround ggf. entfernen
