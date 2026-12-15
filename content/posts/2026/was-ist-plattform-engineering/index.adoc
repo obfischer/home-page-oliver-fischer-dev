@@ -151,12 +151,6 @@ Es gibt vier Prinzipien, die Plattform Engineering ausmachen und gleich sind, un
 3. Plattform als Produkt und
 4. Security und Compliance als Plattformversprechen.
 
-.Mit einem Coding Agenten erweitern wir unsere Wissensbasis
-[mermaid, format=svg, background=00000000]
-....
-include::plattform-engineering-und-seine-saeulen.mmd[]
-....
-
 === Plattform als Produkt
 
 Die Plattform als Produkt zu führen ist das wichtigste Prinzip der obigen vier Prinzipien. Um dieses Prinzip umzusetzen muss die Plattform als Produkt geführt und Entwickelt werden. Dazu gehört eine Produktvision, eine Produktstrategie und eine Produkt-Roadmap und eine enge Einbeziehung der Nutzer der Plattform, die hier nicht mehr Nutzer sind, sondern Kunden und so auch betrachtet werden müssen.
