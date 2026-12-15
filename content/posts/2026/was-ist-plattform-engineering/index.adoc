@@ -54,7 +54,8 @@ categories: ["Software Engineering"]
 # Verbindet thematisch zusammenhängende Artikel
 # Stärkt internes Linking und Content-Cluster
 # Beispiel: ["Git Masterclass"]
-series: ["Plattform Engineering"]
+# todo: Serie aktivieren, wenn https://github.com/luizdepra/hugo-coder/issues/844 gefixt ist
+#series: ["Plattform Engineering"]
 
 # URL-Slug (letzter Teil der URL)
 # Sollte kurz, lesbar und keyword-reich sein
@@ -96,4 +97,85 @@ schema:
 // Coder (Stand: 2026-01-22)
 = Was ist Plattform Engineering?
 
-Was ist Plattform Engineering? kann jetzt geschrieben werden.
+Vielleicht kennen Sie das. Es gibt Dinge, die hat man schon vorher schon so oder so gemacht, doch man hatte keinen eigenen Namen dafür.
+Und dann plötzlich gibt es dafür ein Schlagwort und es ist in aller Munde.
+Zuerst denkt man vielleicht: „Alter Wein in neuen Schläuchen.“ Doch es ist gut endlich einen Namen dafür zu haben, mit dem das, was man tut oder schafft, beschreiben kann.
+Und dann gibt es diesen Begriff und just in diesem Moment beginnt seine Bedeutung sich erneut zu wandeln, weil er erneut ausdifferenziert wird.
+Plattform Engineering ist ein solcher Begriff.
+
+== Plattform Engineering
+
+Plattform Engineering dient dem Bau einer Basis für andere Dienste oder Produkte, die auf dieser Plattform aufbauen. Diese Definition ist bewusst einfach gehalten und ich werde sie etwas später noch konkretisieren. Doch für jetzt dient sie als eine sehr gute Ausgangsbasis.
+Eine Plattform zu bauen ist an sich nichts Neues. Eine Plattform wurde schon früher für viele Produkte gebaut zusammen mit dem eigentlichen Produkt. Oft wurde das dann als Infrastruktur, welche benötigt wird, bezeichnet.
+Was sich durch Plattform Engineering geändert hat, ist, dass die Beziehung zwischen dem einem Produkt und seiner einer Plattform aufgelöst wird und eine Plattform nicht für ein Produkt, sondern für viele gebaut wird.
+
+== Die Plattform ist das Produkt
+
+Die Plattform ist damit selber zu einen Produkt geworden. Dieses Produkt wird unabhängig von den anderen Produkten, die auf ihm aufbauen, entwickelt und gewartet. Die Anforderungen der nutzenden Produkte fließen in das Produkt ein, müssen aber nicht eins zu eins umgesetzt werden, sondern werden generalisiert oder aber auch verworfen, wenn sie mit der Plattform nicht vereinbar sind.
+Gleichzeitig stellt die Plattform selber auch Anforderungen an die auf im laufenden anderen Produkte und Dienste in Form von Standards, die diese einhalten müssen. Dafür stellt die Plattform seinerseits standardisierte Dienste und Funktionen zur Verfügung, die genutzt werden können und nicht selber implementiert werden müssen. Die Plattform gibt die Standards vor. Alles, was auf der Plattform aufbaut, muss sich an diese Standards halten.
+
+
+
+== Ziele in Plattform Engineering
+Mit dem Aufbau einer eigenen Plattform können unterschiedliche Ziele verfolgt werden. Die wichtigsten Ziele im Plattform Engineering sind:
+
+- Reduzierung des Aufwands und der Kosten für ein einzelnes Produkt durch Nutzung von Diensten der Plattform
+- Höhere Autonomie der für die die Plattform nutzenden Teams durch die Bereitstellung von Self-Service-Funktionalitäten
+- Schnellere Entwicklungszyklen durch Beschränkung auf notwendige Funktionen, die nur für das jeweilige Produkt notwendig sind
+- Höhere Sicherheit durch von der Plattform bereitgestellte Dienste für Vulnerability Scanning und Management, Intrusion Detection und Prevention
+- Erreichung einer höheren Unabhängigkeit durch Digitale Souveränität der eigenen Organisation
+- Erfüllung von gesetzlichen und regulatorischen Anforderungen, durch die die Nutzung externer Plattformen und Dienste nicht möglich ist
+
+Gerade die letzten beiden Punkte werden oft nicht in Verbindung mit Plattform Engineering gebracht, da es oft als rein technisches Thema betrachtet wird.
+
+
+== Herausforderungen im Plattform Engineering
+Die vorangehend genannten Ziele stellen die Vorteile dar, die eine erfolgreich umgesetzte Plattform mit sich bringt. Wer sie anstrebt, der verspricht sich Vorteile für seine Firma, die die Herausforderungen, Kosten und Risiken überwiegen.
+
+- Etablierung der Plattform als Produkt
+- Festlegung der mit der Plattform zu erreichenden Ziele
+- Betrieb der Bestandssysteme parallel zum Aufbau der neuen Plattform
+- Migration der bestehenden Systeme in die neue Plattform
+
+Eine Plattform muss wie ein Produkt geführt werden und ist kein reiner Service für andere, an den zu erfüllende Anforderungen gestellt werden, die umzusetzen sind. Ein Produkt braucht eine Produktversion, ein Produktversprechen und ein Produktmanagement. Es muss klar sein, was die Plattform leisten soll und, noch wichtiger, was nicht. Nur so können Ziele benannt und umgesetzt werden.
+Der Aufbau und der Betrieb einer neuen Plattform ist nicht umsonst. Beide Punkte sind mit Kosten verbunden. Bis zu dem Punkt, an dem die neue Plattform vollständig Funktionen übernehmen kann, muss beides betrieben und finanziert werden. Um diesen Berggipfel zu überwinden, bedarf es eines Migrationsplanes, der klar auch Aussagen trifft, wann die Transition und in welchen Schritten erfolgt. So kann es gelingen einen Pass zu finden, mit der dieser kritische Pfad über den Berggipfel eines Plattformprojektes überwunden werden kann.
+Daraus folgen zwei wichtig Punkt im Plattform Engineering, die wichtig sind für den Erfolg:
+- Die richtigen Funktionen für eine Plattform auszuwählen heißt auch Nein zusagen zu Anforderungen und Lösungen in der bestehenden Infrastruktur aufzuzeigen.
+- Den Nutzen der neuen Plattform so früh, aber auch nicht zu früh, zu heben und Altes im vorherigen System abzuschalten, um aus der Falle der Doppelbelastung durch dien parallelen Betrieb von Alt und Neu zu entkommen.
+
+== Hauptprinzipien des Plattform Engineerings
+Es gibt vier Prinzipien, die Plattform Engineering ausmachen und gleich sind, unabhängig von der Art der Plattform, um die es sich handelt.
+
+1. Self-Service,
+2. Standardisierung und Automatisierung,
+3. Plattform als Produkt und
+4. Security und Compliance als Plattformversprechen.
+
+.Mit einem Coding Agenten erweitern wir unsere Wissensbasis
+[mermaid, format=svg, background=00000000]
+....
+include::plattform-engineering-und-seine-saeulen.mmd[]
+....
+
+=== Plattform als Produkt
+
+Die Plattform als Produkt zu führen ist das wichtigste Prinzip der obigen vier Prinzipien. Um dieses Prinzip umzusetzen muss die Plattform als Produkt geführt und Entwickelt werden. Dazu gehört eine Produktvision, eine Produktstrategie und eine Produkt-Roadmap und eine enge Einbeziehung der Nutzer der Plattform, die hier nicht mehr Nutzer sind, sondern Kunden und so auch betrachtet werden müssen.
+
+=== Standardisierung und Automatisierung
+
+Standardisierung und Automatisierung ist das zweitwichtigste Prinzip. Eine Einführung und Nutzung einer Plattform muss immer zu einer höheren Produktivität führen, sowohl auf der Seite des Betriebs, als auch auf der Seite der Kunden der Plattform. Dies ist nur erreichbar, wenn die Plattform dafür auf eine für das Ziel der Plattform passende Standardisierung von Prozessen und Tools setzt und deren Nutzung vollständig automatisiert ist. Dieses Prinzip wird auch als **Golden Path** bezeichnet. Um eine bestimmte Aufgabe zu erledigen gibt es nur eine Möglichkeit. Ein Tooling. Ein Prozess. Manuelle Anpassungen und Abweichungen sind nicht erlaubt.
+
+=== Self-Service
+
+Die Kunden der Plattform müssen in der Lage sein alle Funktionen der Plattform selber einrichten und nutzen zu können, ohne dass vom Plattformteam oder anderen Einheiten eine Unterstützung notwendig ist. Dies soll Reibungsverluste und Verzögerungen vermeiden. Dieses als Self-Service bezeichnetet Prinzip ist möglich, weil Standardisierung und Automation dafür die Grundlage geschaffen haben.
+
+=== Security und Compliance als Plattformversprechen
+
+Das Prinzip der **Security und Compliance als Plattformversprechen** verlagert die Verantwortung für die Einhaltung von Sicherheitsmassnahmen und gesetzlichen oder internen Regulatorien von den Kunden der Plattform weg in die Plattform. Die Plattform stellt hierfür entweder eigene Services bereit oder betreibt Services so, dass deren Nutzung durch die Kunden die Einhaltung aller Anforderungen garantiert.
+
+== Fazit
+In diesem Beitrag haben wir Plattform Engineering als neue Disziplin vorgestellt, die zu einer höheren Effizienz führen kann.
+Während früher eine Plattform als Infrastruktur für ein einzelnes Produkt oder Projekt gebaut wurden, dient eine Plattform im Plattform Engineering als Basis für viele, aufbauend auf Standards und Automatisierung.
+Dies führt zu einer Entlastung der Plattformkunden, die sich wiederum auf die für sie nutzbringende Aspekte konzentrieren können.
+Gutes Plattform Engineering legt dafür das Fundament.
+
