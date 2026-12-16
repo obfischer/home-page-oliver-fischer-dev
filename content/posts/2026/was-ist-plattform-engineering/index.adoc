@@ -98,12 +98,15 @@ schema:
 // Coder (Stand: 2026-01-22)
 = Was ist Plattform Engineering?
 
+== tl;dr
+
+
 Vielleicht kennen Sie das.
 Es gibt Dinge, die hat man vorher schon so oder so gemacht, doch man hatte keinen eigenen Namen dafür.
 Und dann plötzlich gibt es dafür ein Schlagwort und es ist in aller Munde.
 Zuerst denkt man vielleicht: „Alter Wein in neuen Schläuchen.“
 Doch es ist gut, endlich einen Namen dafür zu haben, mit dem man das, was man tut oder schafft, beschreiben kann.
-Und dann gibt es diesen Begriff und just in diesem Moment beginnt seine Bedeutung sich erneut zu wandeln, weil er erneut ausdifferenziert wird.
+Und dann gibt es diesen Begriff und just in diesem Moment beginnt seine Bedeutung sich erneut zu wandeln, weil er weiter ausdifferenziert wird.
 Plattform Engineering ist ein solcher Begriff.
 
 == Plattform Engineering
@@ -131,7 +134,7 @@ Mit dem Aufbau einer eigenen Plattform können unterschiedliche Ziele verfolgt w
 
 - Reduzierung des Aufwands und der Kosten für ein einzelnes Produkt durch Nutzung von Diensten der Plattform
 - Höhere Autonomie der die Plattform nutzenden Teams durch die Bereitstellung von Self-Service-Funktionalitäten
-- Schnellere Entwicklungszyklen durch Beschränkung auf notwendige Funktionen, die nur für das jeweilige Produkt notwendig sind
+- Schnellere Entwicklungszyklen durch Beschränkung auf die Funktionen, die für das jeweilige Produkt spezifisch und notwendig sind
 - Höhere Sicherheit durch von der Plattform bereitgestellte Dienste für Vulnerability Scanning und Management, Intrusion Detection und Prevention
 - Erreichung einer höheren Unabhängigkeit durch digitale Souveränität der eigenen Organisation
 - Erfüllung von gesetzlichen und regulatorischen Anforderungen, durch die die Nutzung externer Plattformen und Dienste nicht möglich ist
@@ -170,16 +173,16 @@ Es gibt vier Prinzipien, die Plattform Engineering ausmachen und gleich sind, un
 
 === Plattform als Produkt
 
-Die Plattform als Produkt zu führen ist das wichtigste Prinzip der obigen vier Prinzipien.
+Die *Plattform als Produkt* zu führen ist das wichtigste Prinzip der obigen vier Prinzipien.
 Um dieses Prinzip umzusetzen, muss die Plattform als Produkt geführt und entwickelt werden.
 Dazu gehört eine Produktvision, eine Produktstrategie, eine Produkt-Roadmap und eine enge Einbeziehung der Nutzer der Plattform, die hier nicht mehr Nutzer sind, sondern Kunden und so auch betrachtet werden müssen.
 
 === Standardisierung und Automatisierung
 
-Standardisierung und Automatisierung ist das zweitwichtigste Prinzip.
+*Standardisierung und Automatisierung* ist das zweitwichtigste Prinzip.
 Eine Einführung und Nutzung einer Plattform muss immer zu einer höheren Produktivität führen, sowohl auf der Seite des Betriebs als auch auf der Seite der Kunden der Plattform.
 Dies ist nur erreichbar, wenn die Plattform dafür auf eine für das Ziel der Plattform passende Standardisierung von Prozessen und Tools setzt und deren Nutzung vollständig automatisiert ist.
-Dieses Prinzip wird auch als **Golden Path** bezeichnet.
+Dieses Prinzip wird auch als *Golden Path* bezeichnet.
 Um eine bestimmte Aufgabe zu erledigen, gibt es nur eine Möglichkeit.
 Ein Tooling.
 Ein Prozess.
@@ -187,9 +190,9 @@ Manuelle Anpassungen und Abweichungen sind nicht erlaubt.
 
 === Self-Service
 
-Die Kunden der Plattform müssen in der Lage sein, alle Funktionen der Plattform selber einrichten und nutzen zu können, ohne dass vom Plattformteam oder anderen Einheiten eine Unterstützung notwendig ist.
+Die Kunden der Plattform müssen in der Lage sein, alle Funktionen der Plattform selber einzurichten und zu nutzen, ohne dass vom Plattformteam oder anderen Einheiten eine Unterstützung notwendig ist.
 Dies soll Reibungsverluste und Verzögerungen vermeiden.
-Dieses als Self-Service bezeichnete Prinzip ist möglich, weil Standardisierung und Automatisierung dafür die Grundlage geschaffen haben.
+Dieses als *Self Service* bezeichnete Prinzip ist möglich, weil Standardisierung und Automatisierung dafür die Grundlage geschaffen haben.
 
 === Security und Compliance als Plattformversprechen
 
