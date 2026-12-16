@@ -1,0 +1,211 @@
+---
+# Quelle: https://gohugo.io/content-management/front-matter/
+
+# Titel des Beitrags
+# Erscheint als <title> im HTML und als H1 auf der Seite
+# Beispiel: "Git Workflow optimieren mit Custom Aliases"
+title: Was ist Plattform Engineering?
+
+# Veröffentlichungsdatum im ISO 8601 Format
+# Wird für Sortierung und Sitemap verwendet
+# Beispiel: 2025-01-22T10:30:00+01:00
+date: 2026-12-16T21:02:03+01:00
+
+# Datum der letzten Aktualisierung
+# Signalisiert Suchmaschinen, dass Content gepflegt wird
+# Bei größeren Updates anpassen, nicht bei Tippfehler-Korrekturen
+# Beispiel: 2025-03-15T14:00:00+01:00
+lastmod: 2026-12-16T21:01:57+01:00
+
+
+# Entwurfsstatus
+# Bei true wird der Beitrag nicht veröffentlicht (außer mit hugo --buildDrafts)
+draft: false
+
+# Meta-Description für Suchmaschinen
+# Erscheint in den Google-Suchergebnissen unter dem Titel
+# Optimal: 150-160 Zeichen, enthält wichtigstes Keyword
+# Beispiel: "Lerne, wie du mit Git Aliases deinen Workflow beschleunigst. Praktische Beispiele für Log-Formatierung und Branch-Management."
+#
+# Bei einer mehrzeiligen Beschreibung kann mit >- gearbeitet werden
+description: >-
+  Einführung in den Begriff des Plattform Engineerings, dessen Ziele und Prinzipien
+
+# Kurzfassung für Listen und Übersichten auf der Website
+# Wird oft auf der Startseite oder in Kategorie-Übersichten angezeigt
+# Kann länger sein als description
+# Beispiel: "Git bietet mächtige Möglichkeiten zur Anpassung. In diesem Artikel zeige ich meine liebsten Aliases und wie du sie einrichtest."
+summary: "Plattform Engineering ist eine Mittel zu Komplexitätsreduzierung und Effizienzsteigerung"
+
+# Autor(en) des Beitrags
+# Kann für Autor-Seiten und strukturierte Daten genutzt werden
+# Beispiel: ["Oliver", "Gastautor"]
+authors: ["Oliver B. Fischer"]
+
+# Tags für Verschlagwortung
+# Feingranulare Themen, werden oft in Tag-Clouds angezeigt
+# Beispiel: ["git", "bash", "produktivität", "cli"]
+tags: []
+
+# Kategorien für grobe Einordnung
+# Übergeordnete Themenbereiche, meist hierarchisch
+# Beispiel: ["Entwicklung", "Tools"]
+categories: ["Betrieb & Infrastruktur"]
+
+# Serie für mehrteilige Beiträge
+# Verbindet thematisch zusammenhängende Artikel
+# Stärkt internes Linking und Content-Cluster
+# Beispiel: ["Git Masterclass"]
+# todo: Serie aktivieren, wenn https://github.com/luizdepra/hugo-coder/issues/844 gefixt ist
+#series: ["Plattform Engineering"]
+
+# URL-Slug (letzter Teil der URL)
+# Sollte kurz, lesbar und keyword-reich sein
+# Bindestriche statt Unterstriche verwenden
+# Beispiel: "git-aliases-workflow"
+slug: "was-ist-plattform-engineering"
+
+# Vollständige URL (überschreibt Standardpfad)
+# Nur setzen wenn nötig, leer lassen für Standardverhalten
+# Beispiel: "/tutorials/git/aliases/"
+url: ""
+
+# Weiterleitungen von alten URLs
+# Wichtig wenn URLs geändert werden, verhindert 404 und erhält SEO-Wert
+# Beispiel: ["/blog/alte-url/", "/2024/git-tips/"]
+aliases: []
+
+# Keywords für Meta-Tag
+# SEO-Wert heute gering, kann aber für interne Suche nützlich sein
+# Beispiel: ["git alias", "git konfiguration", "git workflow"]
+keywords: ["Plattform Engineering"]
+
+# Bilder für Social Media Previews (Open Graph, Twitter Cards)
+# Erstes Bild wird als Vorschaubild verwendet
+# Optimale Größe: 1200x630 Pixel
+# Beispiel: ["images/git-workflow-header.png"]
+images: []
+
+# Schema.org Typ für strukturierte Daten (JSON-LD)
+# Hilft Suchmaschinen den Content-Typ zu verstehen
+# Mögliche Werte: "BlogPosting", "Article", "HowTo", "TechArticle"
+# Beispiel: "TechArticle"
+schema:
+  type: "BlogPosting"
+---
+// Achtung! Die gerenderte Überschrift wird aus dem
+// Front-Matter genommen.
+// Grund dafür sind spezifische Anpassungen für das Theme
+// Coder (Stand: 2026-01-22)
+= Was ist Plattform Engineering?
+
+== tl;dr
+
+- Plattform Engineering zielt auf eine höhere Effizienz im Betrieb hin durch Bereitstellung eines einheitlichen Angebots an Infrastruktur und Services für die Nutzer der Plattform.
+- Plattform Engineering erlaubt die Verlagerung der Verantwortung von den Nutzern auf die Plattform und erleichtert damit die Erreichung der Ziele der Kunden.
+- Plattform Engineering beruht auf den vier Säulen Plattform als Produkt, Self Service, Security und Compliance als Service und Standardisierung und Automatisierung.
+
+Vielleicht kennen Sie das.
+Es gibt Dinge, die hat man vorher schon so oder so gemacht, doch man hatte keinen eigenen Namen dafür.
+Und dann plötzlich gibt es dafür ein Schlagwort und es ist in aller Munde.
+Zuerst denkt man vielleicht: „Alter Wein in neuen Schläuchen.“
+Doch es ist gut, endlich einen Namen dafür zu haben, mit dem man das, was man tut oder schafft, beschreiben kann.
+Und dann gibt es diesen Begriff und just in diesem Moment beginnt seine Bedeutung sich erneut zu wandeln, weil er weiter ausdifferenziert wird.
+Plattform Engineering ist ein solcher Begriff.
+
+== Plattform Engineering
+
+Plattform Engineering dient dem Bau einer Basis für andere Dienste oder Produkte, die auf dieser Plattform aufbauen.
+Diese Definition ist bewusst einfach gehalten und ich werde sie etwas später noch konkretisieren.
+Doch vorerst dient sie als eine sehr gute Ausgangsbasis.
+Eine Plattform zu bauen ist an sich nichts Neues.
+Eine Plattform wurde schon früher für viele Produkte gebaut, zusammen mit dem eigentlichen Produkt.
+Oft wurde das dann als Infrastruktur, welche benötigt wird, bezeichnet.
+Was sich durch Plattform Engineering geändert hat, ist, dass die Beziehung zwischen dem einen Produkt und seiner einen Plattform aufgelöst wird und eine Plattform nicht für ein Produkt, sondern für viele gebaut wird.
+
+== Die Plattform ist das Produkt
+
+Die Plattform ist damit selber zu einem Produkt geworden.
+Dieses Produkt wird unabhängig von den anderen Produkten, die auf ihm aufbauen, entwickelt und gewartet.
+Die Anforderungen der nutzenden Produkte fließen in das Produkt ein, müssen aber nicht eins zu eins umgesetzt werden, sondern werden generalisiert oder aber auch verworfen, wenn sie mit der Plattform nicht vereinbar sind.
+Gleichzeitig stellt die Plattform selber auch Anforderungen an die auf ihr laufenden anderen Produkte und Dienste in Form von Standards, die diese einhalten müssen.
+Dafür stellt die Plattform ihrerseits standardisierte Dienste und Funktionen zur Verfügung, die genutzt werden können und nicht selber implementiert werden müssen.
+Die Plattform gibt die Standards vor. Alles, was auf der Plattform aufbaut, muss sich an diese Standards halten.
+
+== Ziele im Plattform Engineering
+
+Mit dem Aufbau einer eigenen Plattform können unterschiedliche Ziele verfolgt werden. Die wichtigsten Ziele im Plattform Engineering sind:
+
+- Reduzierung des Aufwands und der Kosten für ein einzelnes Produkt durch Nutzung von Diensten der Plattform
+- Höhere Autonomie der die Plattform nutzenden Teams durch die Bereitstellung von Self-Service-Funktionalitäten
+- Schnellere Entwicklungszyklen durch Beschränkung auf die Funktionen, die für das jeweilige Produkt spezifisch und notwendig sind
+- Höhere Sicherheit durch von der Plattform bereitgestellte Dienste für Vulnerability Scanning und Management, Intrusion Detection und Prevention
+- Erreichung einer höheren Unabhängigkeit durch digitale Souveränität der eigenen Organisation
+- Erfüllung von gesetzlichen und regulatorischen Anforderungen, durch die die Nutzung externer Plattformen und Dienste nicht möglich ist
+
+Gerade die letzten beiden Punkte werden oft nicht in Verbindung mit Plattform Engineering gebracht, da es oft als rein technisches Thema betrachtet wird.
+
+== Herausforderungen im Plattform Engineering
+Die vorangehend genannten Ziele stellen die Vorteile dar, die eine erfolgreich umgesetzte Plattform mit sich bringt. Wer sie anstrebt, der verspricht sich Vorteile für seine Firma, die die Herausforderungen, Kosten und Risiken überwiegen.
+
+- Etablierung der Plattform als Produkt
+- Festlegung der mit der Plattform zu erreichenden Ziele
+- Betrieb der Bestandssysteme parallel zum Aufbau der neuen Plattform
+- Migration der bestehenden Systeme in die neue Plattform
+
+Eine Plattform muss wie ein Produkt geführt werden und ist kein reiner Service für andere, an den zu erfüllende Anforderungen gestellt werden, die umzusetzen sind.
+Ein Produkt braucht eine Produktvision, ein Produktversprechen und ein Produktmanagement.
+Es muss klar sein, was die Plattform leisten soll und, noch wichtiger, was nicht. Nur so können Ziele benannt und umgesetzt werden.
+
+Der Aufbau und der Betrieb einer neuen Plattform sind nicht umsonst.
+Beide Punkte sind mit Kosten verbunden.
+Bis zu dem Punkt, an dem die neue Plattform vollständig Funktionen übernehmen kann, muss beides betrieben und finanziert werden.
+Um diesen Berggipfel zu überwinden, bedarf es eines Migrationsplanes, der klar auch Aussagen trifft, wann und in welchen Schritten die Transition erfolgt.
+So kann es gelingen, einen Pass zu finden, mit dem dieser kritische Pfad über den Berggipfel eines Plattformprojektes überwunden werden kann.
+Daraus folgen zwei wichtige Punkte im Plattform Engineering, die wichtig sind für dessen Erfolg:
+
+- Die richtigen Funktionen für eine Plattform auszuwählen, heißt auch Nein zu sagen zu Anforderungen und alternative Lösungen in der bestehenden Infrastruktur aufzuzeigen.
+- Den Nutzen der neuen Plattform so früh, aber auch nicht zu früh, wie möglich zu heben und Altes im vorherigen System abzuschalten, um aus der Falle der Doppelbelastung durch den parallelen Betrieb von Alt und Neu zu entkommen.
+
+== Hauptprinzipien des Plattform Engineerings
+Es gibt vier Prinzipien, die Plattform Engineering ausmachen und gleich sind, unabhängig von der Art der Plattform, um die es sich handelt.
+
+1. Self-Service,
+2. Standardisierung und Automatisierung,
+3. Plattform als Produkt und
+4. Security und Compliance als Plattformversprechen.
+
+=== Plattform als Produkt
+
+Die *Plattform als Produkt* zu führen ist das wichtigste Prinzip der obigen vier Prinzipien.
+Um dieses Prinzip umzusetzen, muss die Plattform als Produkt geführt und entwickelt werden.
+Dazu gehört eine Produktvision, eine Produktstrategie, eine Produkt-Roadmap und eine enge Einbeziehung der Nutzer der Plattform, die hier nicht mehr Nutzer sind, sondern Kunden und so auch betrachtet werden müssen.
+
+=== Standardisierung und Automatisierung
+
+*Standardisierung und Automatisierung* ist das zweitwichtigste Prinzip.
+Eine Einführung und Nutzung einer Plattform muss immer zu einer höheren Produktivität führen, sowohl auf der Seite des Betriebs als auch auf der Seite der Kunden der Plattform.
+Dies ist nur erreichbar, wenn die Plattform dafür auf eine für das Ziel der Plattform passende Standardisierung von Prozessen und Tools setzt und deren Nutzung vollständig automatisiert ist.
+Dieses Prinzip wird auch als *Golden Path* bezeichnet.
+Um eine bestimmte Aufgabe zu erledigen, gibt es nur eine Möglichkeit.
+Ein Tooling.
+Ein Prozess.
+Manuelle Anpassungen und Abweichungen sind nicht erlaubt.
+
+=== Self-Service
+
+Die Kunden der Plattform müssen in der Lage sein, alle Funktionen der Plattform selber einzurichten und zu nutzen, ohne dass vom Plattformteam oder anderen Einheiten eine Unterstützung notwendig ist.
+Dies soll Reibungsverluste und Verzögerungen vermeiden.
+Dieses als *Self Service* bezeichnete Prinzip ist möglich, weil Standardisierung und Automatisierung dafür die Grundlage geschaffen haben.
+
+=== Security und Compliance als Plattformversprechen
+
+Das Prinzip der **Security und Compliance als Plattformversprechen** verlagert die Verantwortung für die Einhaltung von Sicherheitsmaßnahmen und gesetzlichen oder internen Regelungen von den Kunden der Plattform weg in die Plattform.
+Die Plattform stellt hierfür entweder eigene Services bereit oder betreibt Services so, dass deren Nutzung durch die Kunden die Einhaltung aller Anforderungen garantiert.
+
+== Fazit
+
+In diesem Beitrag haben wir Plattform Engineering als neue Disziplin vorgestellt, die zu einer höheren Effizienz führen kann.
+Während früher eine Plattform als Infrastruktur für ein einzelnes Produkt oder Projekt gebaut wurde, dient eine Plattform im Plattform Engineering als Basis für viele, aufbauend auf Standards und Automatisierung.
+Dies führt zu einer Entlastung der Plattformkunden, die sich wiederum auf die für sie nutzbringenden Aspekte konzentrieren können.
+Gutes Plattform Engineering legt dafür das Fundament.
