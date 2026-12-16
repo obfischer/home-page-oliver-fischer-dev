@@ -108,7 +108,9 @@ Plattform Engineering ist ein solcher Begriff.
 
 == Plattform Engineering
 
-Plattform Engineering dient dem Bau einer Basis für andere Dienste oder Produkte, die auf dieser Plattform aufbauen. Diese Definition ist bewusst einfach gehalten und ich werde sie etwas später noch konkretisieren. Doch für jetzt dient sie als eine sehr gute Ausgangsbasis.
+Plattform Engineering dient dem Bau einer Basis für andere Dienste oder Produkte, die auf dieser Plattform aufbauen.
+Diese Definition ist bewusst einfach gehalten und ich werde sie etwas später noch konkretisieren.
+Doch vorerst dient sie als eine sehr gute Ausgangsbasis.
 Eine Plattform zu bauen ist an sich nichts Neues.
 Eine Plattform wurde schon früher für viele Produkte gebaut, zusammen mit dem eigentlichen Produkt.
 Oft wurde das dann als Infrastruktur, welche benötigt wird, bezeichnet.
@@ -123,8 +125,8 @@ Gleichzeitig stellt die Plattform selber auch Anforderungen an die auf ihr laufe
 Dafür stellt die Plattform ihrerseits standardisierte Dienste und Funktionen zur Verfügung, die genutzt werden können und nicht selber implementiert werden müssen.
 Die Plattform gibt die Standards vor. Alles, was auf der Plattform aufbaut, muss sich an diese Standards halten.
 
-
 == Ziele im Plattform Engineering
+
 Mit dem Aufbau einer eigenen Plattform können unterschiedliche Ziele verfolgt werden. Die wichtigsten Ziele im Plattform Engineering sind:
 
 - Reduzierung des Aufwands und der Kosten für ein einzelnes Produkt durch Nutzung von Diensten der Plattform
@@ -175,7 +177,7 @@ Dazu gehört eine Produktvision, eine Produktstrategie und eine Produkt-Roadmap 
 === Standardisierung und Automatisierung
 
 Standardisierung und Automatisierung ist das zweitwichtigste Prinzip.
-Eine Einführung und Nutzung einer Plattform muss immer zu einer höheren Produktivität führen, sowohl auf der Seite des Betriebs, als auch auf der Seite der Kunden der Plattform.
+Eine Einführung und Nutzung einer Plattform muss immer zu einer höheren Produktivität führen, sowohl auf der Seite des Betriebs als auch auf der Seite der Kunden der Plattform.
 Dies ist nur erreichbar, wenn die Plattform dafür auf eine für das Ziel der Plattform passende Standardisierung von Prozessen und Tools setzt und deren Nutzung vollständig automatisiert ist.
 Dieses Prinzip wird auch als **Golden Path** bezeichnet.
 Um eine bestimmte Aufgabe zu erledigen, gibt es nur eine Möglichkeit.
@@ -191,7 +193,7 @@ Dieses als Self-Service bezeichnete Prinzip ist möglich, weil Standardisierung 
 
 === Security und Compliance als Plattformversprechen
 
-Das Prinzip der **Security und Compliance als Plattformversprechen** verlagert die Verantwortung für die Einhaltung von Sicherheitsmaßnahmen und gesetzlichen oder internen Regulatorien von den Kunden der Plattform weg in die Plattform.
+Das Prinzip der **Security und Compliance als Plattformversprechen** verlagert die Verantwortung für die Einhaltung von Sicherheitsmaßnahmen und gesetzlichen oder internen Regelungen von den Kunden der Plattform weg in die Plattform.
 Die Plattform stellt hierfür entweder eigene Services bereit oder betreibt Services so, dass deren Nutzung durch die Kunden die Einhaltung aller Anforderungen garantiert.
 
 == Fazit
