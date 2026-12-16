@@ -21,6 +21,7 @@ Ein Artikel wird durch die seine Kategorien Themengebieten zugeordnet.
 * Human Factor
 * Internationalisierung
 * Software Engineering
+* Betrieb & Infrastruktur
 * Spring
 
 == Tags
