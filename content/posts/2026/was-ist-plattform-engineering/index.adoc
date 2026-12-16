@@ -153,7 +153,7 @@ Es muss klar sein, was die Plattform leisten soll und, noch wichtiger, was nicht
 Der Aufbau und der Betrieb einer neuen Plattform sind nicht umsonst.
 Beide Punkte sind mit Kosten verbunden.
 Bis zu dem Punkt, an dem die neue Plattform vollständig Funktionen übernehmen kann, muss beides betrieben und finanziert werden.
-Um diesen Berggipfel zu überwinden, bedarf es eines Migrationsplanes, der klar auch Aussagen trifft, wann die Transition und in welchen Schritten erfolgt.
+Um diesen Berggipfel zu überwinden, bedarf es eines Migrationsplanes, der klar auch Aussagen trifft, wann und in welchen Schritten die Transition erfolgt.
 So kann es gelingen, einen Pass zu finden, mit dem dieser kritische Pfad über den Berggipfel eines Plattformprojektes überwunden werden kann.
 Daraus folgen zwei wichtige Punkte im Plattform Engineering, die wichtig sind für dessen Erfolg:
 
@@ -172,7 +172,7 @@ Es gibt vier Prinzipien, die Plattform Engineering ausmachen und gleich sind, un
 
 Die Plattform als Produkt zu führen ist das wichtigste Prinzip der obigen vier Prinzipien.
 Um dieses Prinzip umzusetzen, muss die Plattform als Produkt geführt und entwickelt werden.
-Dazu gehört eine Produktvision, eine Produktstrategie und eine Produkt-Roadmap und eine enge Einbeziehung der Nutzer der Plattform, die hier nicht mehr Nutzer sind, sondern Kunden und so auch betrachtet werden müssen.
+Dazu gehört eine Produktvision, eine Produktstrategie, eine Produkt-Roadmap und eine enge Einbeziehung der Nutzer der Plattform, die hier nicht mehr Nutzer sind, sondern Kunden und so auch betrachtet werden müssen.
 
 === Standardisierung und Automatisierung
 
@@ -189,7 +189,7 @@ Manuelle Anpassungen und Abweichungen sind nicht erlaubt.
 
 Die Kunden der Plattform müssen in der Lage sein, alle Funktionen der Plattform selber einrichten und nutzen zu können, ohne dass vom Plattformteam oder anderen Einheiten eine Unterstützung notwendig ist.
 Dies soll Reibungsverluste und Verzögerungen vermeiden.
-Dieses als Self-Service bezeichnete Prinzip ist möglich, weil Standardisierung und Automation dafür die Grundlage geschaffen haben.
+Dieses als Self-Service bezeichnete Prinzip ist möglich, weil Standardisierung und Automatisierung dafür die Grundlage geschaffen haben.
 
 === Security und Compliance als Plattformversprechen
 
