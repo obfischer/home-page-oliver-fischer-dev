@@ -17,6 +17,7 @@ date: 2026-12-15T20:24:54+01:00
 # Beispiel: 2025-03-15T14:00:00+01:00
 lastmod: 2026-12-15T20:24:54+01:00
 
+
 # Entwurfsstatus
 # Bei true wird der Beitrag nicht veröffentlicht (außer mit hugo --buildDrafts)
 draft: true
@@ -26,7 +27,7 @@ draft: true
 # Optimal: 150-160 Zeichen, enthält wichtigstes Keyword
 # Beispiel: "Lerne, wie du mit Git Aliases deinen Workflow beschleunigst. Praktische Beispiele für Log-Formatierung und Branch-Management."
 #
-# Bei einer mehrzeiligen Beschreibung kann mit >- gerarbeitet werden
+# Bei einer mehrzeiligen Beschreibung kann mit >- gearbeitet werden
 description: ""
 
 # Kurzfassung für Listen und Übersichten auf der Website
@@ -95,10 +96,30 @@ schema:
 // Front-Matter genommen.
 // Grund dafür sind spezifische Anpassungen für das Theme
 // Coder (Stand: 2026-01-22)
+// --- Start ---
+// Fehler: 2
+// Regelverstoß: Bindestrich/Durchkopplung (Duden D 40, D 22): Zusammensetzungen aus Substantiven, auch mit englischem Bestandteil, werden zusammen- oder mit Bindestrich geschrieben, nicht getrennt. Betrifft alle Vorkommen im Dokument (inkl. title, categories).
+// Korrekturvorschlag: „Plattform-Engineering“
+// --- Ende ---
 = Was ist Plattform Engineering?
 
+// --- Start ---
+// Fehler: 3
+// Regelverstoß: Wortdopplung: „schon“ steht zweimal im selben Satzglied.
+// Korrekturvorschlag: „Es gibt Dinge, die hat man vorher schon so oder so gemacht, …“
+// --- Ende ---
 Vielleicht kennen Sie das. Es gibt Dinge, die hat man schon vorher schon so oder so gemacht, doch man hatte keinen eigenen Namen dafür.
 Und dann plötzlich gibt es dafür ein Schlagwort und es ist in aller Munde.
+// --- Start ---
+// Fehler: 4
+// Regelverstoß: Kommasetzung (Duden D 117): Erweiterte Infinitivgruppe, die von einem Korrelat („es“) angekündigt wird, muss durch Komma abgetrennt werden.
+// Korrekturvorschlag: „Doch es ist gut, endlich einen Namen dafür zu haben, …“
+// --- Ende ---
+// --- Start ---
+// Fehler: 5
+// Regelverstoß: Grammatik: Im Relativsatz fehlt das Subjekt („man“).
+// Korrekturvorschlag: „… einen Namen dafür zu haben, mit dem man das, was man tut oder schafft, beschreiben kann.“
+// --- Ende ---
 Zuerst denkt man vielleicht: „Alter Wein in neuen Schläuchen.“ Doch es ist gut endlich einen Namen dafür zu haben, mit dem das, was man tut oder schafft, beschreiben kann.
 Und dann gibt es diesen Begriff und just in diesem Moment beginnt seine Bedeutung sich erneut zu wandeln, weil er erneut ausdifferenziert wird.
 Plattform Engineering ist ein solcher Begriff.
@@ -107,11 +128,31 @@ Plattform Engineering ist ein solcher Begriff.
 
 Plattform Engineering dient dem Bau einer Basis für andere Dienste oder Produkte, die auf dieser Plattform aufbauen. Diese Definition ist bewusst einfach gehalten und ich werde sie etwas später noch konkretisieren. Doch für jetzt dient sie als eine sehr gute Ausgangsbasis.
 Eine Plattform zu bauen ist an sich nichts Neues. Eine Plattform wurde schon früher für viele Produkte gebaut zusammen mit dem eigentlichen Produkt. Oft wurde das dann als Infrastruktur, welche benötigt wird, bezeichnet.
+// --- Start ---
+// Fehler: 6
+// Regelverstoß: Grammatik/Deklination: Zahlwort „ein“ im Dativ nach bestimmtem Artikel bzw. Possessivpronomen wird schwach dekliniert („dem einen“, „seiner einen“).
+// Korrekturvorschlag: „… die Beziehung zwischen dem einen Produkt und seiner einen Plattform aufgelöst wird …“
+// --- Ende ---
 Was sich durch Plattform Engineering geändert hat, ist, dass die Beziehung zwischen dem einem Produkt und seiner einer Plattform aufgelöst wird und eine Plattform nicht für ein Produkt, sondern für viele gebaut wird.
 
 == Die Plattform ist das Produkt
 
+// --- Start ---
+// Fehler: 7
+// Regelverstoß: Grammatik/Kasus: Die Präposition „zu“ verlangt den Dativ.
+// Korrekturvorschlag: „… selber zu einem Produkt geworden.“
+// --- Ende ---
 Die Plattform ist damit selber zu einen Produkt geworden. Dieses Produkt wird unabhängig von den anderen Produkten, die auf ihm aufbauen, entwickelt und gewartet. Die Anforderungen der nutzenden Produkte fließen in das Produkt ein, müssen aber nicht eins zu eins umgesetzt werden, sondern werden generalisiert oder aber auch verworfen, wenn sie mit der Plattform nicht vereinbar sind.
+// --- Start ---
+// Fehler: 8
+// Regelverstoß: Grammatik: „auf im laufenden“ ist ungrammatisch; Bezugswort ist „die Plattform“ (Femininum), daher „auf ihr“.
+// Korrekturvorschlag: „… Anforderungen an die anderen auf ihr laufenden Produkte und Dienste …“
+// --- Ende ---
+// --- Start ---
+// Fehler: 9
+// Regelverstoß: Grammatik/Kongruenz: Das Pronomen muss sich nach dem Genus von „die Plattform“ (Femininum) richten.
+// Korrekturvorschlag: „Dafür stellt die Plattform ihrerseits standardisierte Dienste …“
+// --- Ende ---
 Gleichzeitig stellt die Plattform selber auch Anforderungen an die auf im laufenden anderen Produkte und Dienste in Form von Standards, die diese einhalten müssen. Dafür stellt die Plattform seinerseits standardisierte Dienste und Funktionen zur Verfügung, die genutzt werden können und nicht selber implementiert werden müssen. Die Plattform gibt die Standards vor. Alles, was auf der Plattform aufbaut, muss sich an diese Standards halten.
 
 
@@ -120,9 +161,19 @@ Gleichzeitig stellt die Plattform selber auch Anforderungen an die auf im laufen
 Mit dem Aufbau einer eigenen Plattform können unterschiedliche Ziele verfolgt werden. Die wichtigsten Ziele im Plattform Engineering sind:
 
 - Reduzierung des Aufwands und der Kosten für ein einzelnes Produkt durch Nutzung von Diensten der Plattform
+// --- Start ---
+// Fehler: 10
+// Regelverstoß: Grammatik: „für die“ ist überflüssig; das Partizipialattribut „die Plattform nutzenden“ steht direkt nach dem Artikel.
+// Korrekturvorschlag: „Höhere Autonomie der die Plattform nutzenden Teams …“
+// --- Ende ---
 - Höhere Autonomie der für die die Plattform nutzenden Teams durch die Bereitstellung von Self-Service-Funktionalitäten
 - Schnellere Entwicklungszyklen durch Beschränkung auf notwendige Funktionen, die nur für das jeweilige Produkt notwendig sind
 - Höhere Sicherheit durch von der Plattform bereitgestellte Dienste für Vulnerability Scanning und Management, Intrusion Detection und Prevention
+// --- Start ---
+// Fehler: 11
+// Regelverstoß: Groß- und Kleinschreibung (Duden D 89): Adjektive in festen Verbindungen werden kleingeschrieben, sofern kein Eigenname vorliegt.
+// Korrekturvorschlag: „… durch digitale Souveränität der eigenen Organisation“
+// --- Ende ---
 - Erreichung einer höheren Unabhängigkeit durch Digitale Souveränität der eigenen Organisation
 - Erfüllung von gesetzlichen und regulatorischen Anforderungen, durch die die Nutzung externer Plattformen und Dienste nicht möglich ist
 
@@ -137,10 +188,50 @@ Die vorangehend genannten Ziele stellen die Vorteile dar, die eine erfolgreich u
 - Betrieb der Bestandssysteme parallel zum Aufbau der neuen Plattform
 - Migration der bestehenden Systeme in die neue Plattform
 
+// --- Start ---
+// Fehler: 12
+// Regelverstoß: Wortverwechslung: Gemeint ist vermutlich „Produktvision“ (vgl. Abschnitt „Plattform als Produkt“).
+// Korrekturvorschlag: „Ein Produkt braucht eine Produktvision, ein Produktversprechen und ein Produktmanagement.“
+// --- Ende ---
 Eine Plattform muss wie ein Produkt geführt werden und ist kein reiner Service für andere, an den zu erfüllende Anforderungen gestellt werden, die umzusetzen sind. Ein Produkt braucht eine Produktversion, ein Produktversprechen und ein Produktmanagement. Es muss klar sein, was die Plattform leisten soll und, noch wichtiger, was nicht. Nur so können Ziele benannt und umgesetzt werden.
+// --- Start ---
+// Fehler: 13
+// Regelverstoß: Grammatik/Kongruenz: Zwei durch „und“ verbundene Subjekte (mit eigenem Artikel) verlangen das Verb im Plural.
+// Korrekturvorschlag: „Der Aufbau und der Betrieb einer neuen Plattform sind nicht umsonst.“
+// --- Ende ---
+// --- Start ---
+// Fehler: 14
+// Regelverstoß: Kommasetzung (Duden D 117): Erweiterte Infinitivgruppe mit Korrelat „es“ muss durch Komma abgetrennt werden.
+// Korrekturvorschlag: „So kann es gelingen, einen Pass zu finden, …“
+// --- Ende ---
+// --- Start ---
+// Fehler: 15
+// Regelverstoß: Grammatik/Kongruenz: Das Relativpronomen richtet sich nach dem Bezugswort „der Pass“ (Maskulinum).
+// Korrekturvorschlag: „… einen Pass zu finden, mit dem dieser kritische Pfad …“
+// --- Ende ---
 Der Aufbau und der Betrieb einer neuen Plattform ist nicht umsonst. Beide Punkte sind mit Kosten verbunden. Bis zu dem Punkt, an dem die neue Plattform vollständig Funktionen übernehmen kann, muss beides betrieben und finanziert werden. Um diesen Berggipfel zu überwinden, bedarf es eines Migrationsplanes, der klar auch Aussagen trifft, wann die Transition und in welchen Schritten erfolgt. So kann es gelingen einen Pass zu finden, mit der dieser kritische Pfad über den Berggipfel eines Plattformprojektes überwunden werden kann.
+// --- Start ---
+// Fehler: 16
+// Regelverstoß: Grammatik/Deklination: Adjektiv und Substantiv müssen im Plural flektiert werden.
+// Korrekturvorschlag: „Daraus folgen zwei wichtige Punkte im Plattform-Engineering, …“
+// --- Ende ---
 Daraus folgen zwei wichtig Punkt im Plattform Engineering, die wichtig sind für den Erfolg:
+// --- Start ---
+// Fehler: 17
+// Regelverstoß: Getrennt- und Zusammenschreibung (Duden D 49): „Nein sagen“ ist eine Fügung aus Substantiv und Verb; „zu“ steht getrennt. „zusagen“ (= zustimmen) ist ein anderes Wort.
+// Korrekturvorschlag: „… heißt auch, Nein zu sagen zu Anforderungen …“
+// --- Ende ---
 - Die richtigen Funktionen für eine Plattform auszuwählen heißt auch Nein zusagen zu Anforderungen und Lösungen in der bestehenden Infrastruktur aufzuzeigen.
+// --- Start ---
+// Fehler: 18
+// Regelverstoß: Grammatik: Vergleichspartikel „so früh“ ohne Vergleichsglied ist unvollständig.
+// Korrekturvorschlag: „Den Nutzen der neuen Plattform so früh wie möglich, aber auch nicht zu früh, zu heben …“
+// --- Ende ---
+// --- Start ---
+// Fehler: 19
+// Regelverstoß: Rechtschreibung: Tippfehler beim Artikel.
+// Korrekturvorschlag: „… durch den parallelen Betrieb von Alt und Neu …“
+// --- Ende ---
 - Den Nutzen der neuen Plattform so früh, aber auch nicht zu früh, zu heben und Altes im vorherigen System abzuschalten, um aus der Falle der Doppelbelastung durch dien parallelen Betrieb von Alt und Neu zu entkommen.
 
 == Hauptprinzipien des Plattform Engineerings
@@ -153,23 +244,73 @@ Es gibt vier Prinzipien, die Plattform Engineering ausmachen und gleich sind, un
 
 === Plattform als Produkt
 
+// --- Start ---
+// Fehler: 20
+// Regelverstoß: Kommasetzung (Duden D 117): Infinitivgruppe mit „um … zu“ muss durch Komma abgetrennt werden.
+// Korrekturvorschlag: „Um dieses Prinzip umzusetzen, muss die Plattform …“
+// --- Ende ---
+// --- Start ---
+// Fehler: 21
+// Regelverstoß: Groß- und Kleinschreibung (Duden D 69): Partizipien als Teil des Prädikats werden kleingeschrieben.
+// Korrekturvorschlag: „… als Produkt geführt und entwickelt werden.“
+// --- Ende ---
+// --- Start ---
+// Fehler: 22
+// Regelverstoß: Grammatik/Kongruenz und Aufzählung: Mehrere Subjekte verlangen den Plural; in einer Aufzählung steht „und“ nur vor dem letzten Glied.
+// Korrekturvorschlag: „Dazu gehören eine Produktvision, eine Produktstrategie, eine Produkt-Roadmap und eine enge Einbeziehung der Nutzer …“
+// --- Ende ---
 Die Plattform als Produkt zu führen ist das wichtigste Prinzip der obigen vier Prinzipien. Um dieses Prinzip umzusetzen muss die Plattform als Produkt geführt und Entwickelt werden. Dazu gehört eine Produktvision, eine Produktstrategie und eine Produkt-Roadmap und eine enge Einbeziehung der Nutzer der Plattform, die hier nicht mehr Nutzer sind, sondern Kunden und so auch betrachtet werden müssen.
 
 === Standardisierung und Automatisierung
 
+// --- Start ---
+// Fehler: 23
+// Regelverstoß: Kommasetzung (Duden D 103): Vor dem zweiten Teil der mehrteiligen Konjunktion „sowohl … als auch“ steht kein Komma.
+// Korrekturvorschlag: „… sowohl auf der Seite des Betriebs als auch auf der Seite der Kunden der Plattform.“
+// --- Ende ---
+// --- Start ---
+// Fehler: 24
+// Regelverstoß: Kommasetzung (Duden D 117): Infinitivgruppe mit „um … zu“ muss durch Komma abgetrennt werden.
+// Korrekturvorschlag: „Um eine bestimmte Aufgabe zu erledigen, gibt es nur eine Möglichkeit.“
+// --- Ende ---
 Standardisierung und Automatisierung ist das zweitwichtigste Prinzip. Eine Einführung und Nutzung einer Plattform muss immer zu einer höheren Produktivität führen, sowohl auf der Seite des Betriebs, als auch auf der Seite der Kunden der Plattform. Dies ist nur erreichbar, wenn die Plattform dafür auf eine für das Ziel der Plattform passende Standardisierung von Prozessen und Tools setzt und deren Nutzung vollständig automatisiert ist. Dieses Prinzip wird auch als **Golden Path** bezeichnet. Um eine bestimmte Aufgabe zu erledigen gibt es nur eine Möglichkeit. Ein Tooling. Ein Prozess. Manuelle Anpassungen und Abweichungen sind nicht erlaubt.
 
 === Self-Service
 
+// --- Start ---
+// Fehler: 25
+// Regelverstoß: Kommasetzung (Duden D 117): Erweiterte Infinitivgruppe, die von einem Substantiv („in der Lage sein“) abhängt, muss durch Komma abgetrennt werden.
+// Korrekturvorschlag: „… müssen in der Lage sein, alle Funktionen der Plattform selber einrichten und nutzen zu können, …“
+// --- Ende ---
+// --- Start ---
+// Fehler: 26
+// Regelverstoß: Rechtschreibung: Tippfehler im Partizip.
+// Korrekturvorschlag: „Dieses als Self-Service bezeichnete Prinzip …“
+// --- Ende ---
 Die Kunden der Plattform müssen in der Lage sein alle Funktionen der Plattform selber einrichten und nutzen zu können, ohne dass vom Plattformteam oder anderen Einheiten eine Unterstützung notwendig ist. Dies soll Reibungsverluste und Verzögerungen vermeiden. Dieses als Self-Service bezeichnetet Prinzip ist möglich, weil Standardisierung und Automation dafür die Grundlage geschaffen haben.
 
 === Security und Compliance als Plattformversprechen
 
+// --- Start ---
+// Fehler: 27
+// Regelverstoß: Rechtschreibung (Duden D 160): Nach langem Vokal steht in Deutschland „ß“ („Maß“, „Maßnahme“).
+// Korrekturvorschlag: „… Einhaltung von Sicherheitsmaßnahmen …“
+// --- Ende ---
 Das Prinzip der **Security und Compliance als Plattformversprechen** verlagert die Verantwortung für die Einhaltung von Sicherheitsmassnahmen und gesetzlichen oder internen Regulatorien von den Kunden der Plattform weg in die Plattform. Die Plattform stellt hierfür entweder eigene Services bereit oder betreibt Services so, dass deren Nutzung durch die Kunden die Einhaltung aller Anforderungen garantiert.
 
 == Fazit
 In diesem Beitrag haben wir Plattform Engineering als neue Disziplin vorgestellt, die zu einer höheren Effizienz führen kann.
+// --- Start ---
+// Fehler: 28
+// Regelverstoß: Grammatik/Kongruenz: Subjekt „eine Plattform“ steht im Singular.
+// Korrekturvorschlag: „Während früher eine Plattform als Infrastruktur für ein einzelnes Produkt oder Projekt gebaut wurde, …“
+// --- Ende ---
 Während früher eine Plattform als Infrastruktur für ein einzelnes Produkt oder Projekt gebaut wurden, dient eine Plattform im Plattform Engineering als Basis für viele, aufbauend auf Standards und Automatisierung.
+// --- Start ---
+// Fehler: 29
+// Regelverstoß: Grammatik/Deklination: Adjektiv nach bestimmtem Artikel im Plural (Akkusativ) wird schwach flektiert.
+// Korrekturvorschlag: „… auf die für sie nutzbringenden Aspekte konzentrieren können.“
+// --- Ende ---
 Dies führt zu einer Entlastung der Plattformkunden, die sich wiederum auf die für sie nutzbringende Aspekte konzentrieren können.
 Gutes Plattform Engineering legt dafür das Fundament.
 
