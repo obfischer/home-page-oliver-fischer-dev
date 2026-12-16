@@ -26,7 +26,7 @@ draft: true
 # Optimal: 150-160 Zeichen, enthält wichtigstes Keyword
 # Beispiel: "Lerne, wie du mit Git Aliases deinen Workflow beschleunigst. Praktische Beispiele für Log-Formatierung und Branch-Management."
 #
-# Bei einer mehrzeiligen Beschreibung kann mit >- gerarbeitet werden
+# Bei einer mehrzeiligen Beschreibung kann mit >- gearbeitet werden
 description: ""
 
 # Kurzfassung für Listen und Übersichten auf der Website
@@ -63,7 +63,7 @@ series: []
 slug: "{{ .Name }}"
 
 # Vollständige URL (überschreibt Standardpfad)
-# Nur setzen wenn nötig, leer lassen für Standardverhalten
+# Nur setzen, wenn nötig, leer lassen für Standardverhalten
 # Beispiel: "/tutorials/git/aliases/"
 url: ""
 
