@@ -49,7 +49,7 @@ tags: []
 # Kategorien für grobe Einordnung
 # Übergeordnete Themenbereiche, meist hierarchisch
 # Beispiel: ["Entwicklung", "Tools"]
-categories: ["Software Engineering"]
+categories: ["Betrieb & Infrastruktur"]
 
 # Serie für mehrteilige Beiträge
 # Verbindet thematisch zusammenhängende Artikel
@@ -77,7 +77,7 @@ aliases: []
 # Keywords für Meta-Tag
 # SEO-Wert heute gering, kann aber für interne Suche nützlich sein
 # Beispiel: ["git alias", "git konfiguration", "git workflow"]
-keywords: []
+keywords: ["Plattform Engineering"]
 
 # Bilder für Social Media Previews (Open Graph, Twitter Cards)
 # Erstes Bild wird als Vorschaubild verwendet
@@ -100,6 +100,9 @@ schema:
 
 == tl;dr
 
+- Plattform Engineering zielt auf eine höhere Effizienz im Betrieb hin durch Bereitstellung eines einheitlichen Angebots an Infrastruktur und Services für die Nutzer der Plattform.
+- Plattform Engineering erlaubt die Verlagerung der Verantwortung von den Nutzern auf die Plattform und erleichtert damit die Erreichung der Ziele der Kunden.
+- Plattform Engineering beruht auf den vier Säulen Plattform als Produkt, Self Service, Security und Compliance als Service und Standardisierung und Automatisierung.
 
 Vielleicht kennen Sie das.
 Es gibt Dinge, die hat man vorher schon so oder so gemacht, doch man hatte keinen eigenen Namen dafür.
