@@ -15,7 +15,7 @@ date: 2026-12-16T21:02:03+01:00
 # Signalisiert Suchmaschinen, dass Content gepflegt wird
 # Bei größeren Updates anpassen, nicht bei Tippfehler-Korrekturen
 # Beispiel: 2025-03-15T14:00:00+01:00
-lastmod: 2026-12-16T21:01:57+01:00
+lastmod: 2026-12-17T22:38:11+01:00
 
 
 # Entwurfsstatus
@@ -205,7 +205,7 @@ Die Plattform stellt hierfür entweder eigene Services bereit oder betreibt Serv
 
 == Fazit
 
-In diesem Beitrag haben wir Plattform Engineering als neue Disziplin vorgestellt, die zu einer höheren Effizienz führen kann.
+In diesem Beitrag haben wir Plattform Engineering als Disziplin vorgestellt, die zu einer höheren Effizienz führen kann.
 Während früher eine Plattform als Infrastruktur für ein einzelnes Produkt oder Projekt gebaut wurde, dient eine Plattform im Plattform Engineering als Basis für viele, aufbauend auf Standards und Automatisierung.
 Dies führt zu einer Entlastung der Plattformkunden, die sich wiederum auf die für sie nutzbringenden Aspekte konzentrieren können.
 Gutes Plattform Engineering legt dafür das Fundament.
